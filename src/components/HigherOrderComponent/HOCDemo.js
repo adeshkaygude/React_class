@@ -5,14 +5,8 @@ import TotalCars from "./TotalCars";
 const HOCDemo = () => {
   return (
     <div>
-      <h2>Higher Order Component Demo</h2>
-
-      <hr />
-
       <TotalBikes />
-
       <hr />
-
       <TotalCars />
     </div>
   );

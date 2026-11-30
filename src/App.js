@@ -1,4 +1,7 @@
-import PlayersampleMain from "./components/Sample______/PlayersampleMain";
+// import ClassComps from "./components/class-component/ClassComps";
+import LIfeCycle from "./components/class-component/LIfeCycle";
+// import HOCDemo from "./components/HigherOrderComponent/HOCDemo";
+// import PlayersampleMain from "./components/Sample______/PlayersampleMain";
 
 // import RefDemo from "./components/Ref_demo/RefDemo";
 // import SimpaleRef from "./components/Ref_demo/SimpaleRef";
@@ -13,7 +16,7 @@ import PlayersampleMain from "./components/Sample______/PlayersampleMain";
 const App = () => {
   return (
     <div>
-      <PlayersampleMain />
+      {/* <PlayersampleMain /> */}
       {/* <SimpaleRef />*/}
       {/* <RefDemo /> */}
       {/* <VideoPlayer /> */}
@@ -22,6 +25,9 @@ const App = () => {
       {/* <HOCDemo /> */}
       {/* <RenderProps /> */}
       {/* <CustomHooks /> */}
+      {/* <HOCDemo /> */}
+      {/* <ClassComps /> */}
+      <LIfeCycle />
     </div>
   );
 };
