@@ -1,19 +1,9 @@
-import PlayersampleMain from "./components/Sample______/PlayersampleMain";
-
-// import RefDemo from "./components/Ref_demo/RefDemo";
-// import SimpaleRef from "./components/Ref_demo/SimpaleRef";
-// import VideoPlayer from "./components/Ref_demo/VIdeoPlayer";
-// import HOCDemo from "./components/HigherOrderComponent/HOCDemo";
-// import CustomHooks from "./components/CustomHooks/CustomHooks";
-// import RenderProps from "./components/RenderProps.js/RenderProps";
-// import AccesssChildRefNode from "./components/Ref_demo/AccesssChildRefNode";
-// import CountdownWatch from "./components/Ref_demo/CountdownWatch";
-// import RefDemo from "./components/Ref_demo/RefDemo";
+import PriorityMain from "./components/task_Priority.js/PriorityMain";
 
 const App = () => {
   return (
     <div>
-      <PlayersampleMain />
+      {/* <PlayersampleMain /> */}
       {/* <SimpaleRef />*/}
       {/* <RefDemo /> */}
       {/* <VideoPlayer /> */}
@@ -22,6 +12,7 @@ const App = () => {
       {/* <HOCDemo /> */}
       {/* <RenderProps /> */}
       {/* <CustomHooks /> */}
+      <PriorityMain />
     </div>
   );
 };
