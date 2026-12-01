@@ -2,11 +2,18 @@ import React, { useContext } from "react";
 import { PriorityContext } from "./PriorityContext";
 
 const LeftChild = () => {
-  // Context मधून task access केला
   const { task } = useContext(PriorityContext);
 
   return (
-    <div>
+    <div
+      style={{
+        backgroundColor: "rgb(234, 234, 148)",
+        padding: 10,
+        margin: 10,
+        borderRadius: 5,
+        width: "50%",
+      }}
+    >
       <h3>Left Child - Task List</h3>
 
       {task.map((item) => (

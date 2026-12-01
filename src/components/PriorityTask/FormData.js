@@ -4,37 +4,28 @@ import { PriorityContext } from "./PriorityContext";
 const FormData = () => {
   const { addTask } = useContext(PriorityContext);
 
-  // सर्व input साठी एकच state (Object)
   const [formdata, setformdata] = useState({
     taskName: "",
     description: "",
     priority: "",
   });
 
-  // Input मधील value update करण्यासाठी function
-  const handleChange = (event) => {
-    const { name, value } = event.target;
-
+  // update a input value
+  const handleChange = (e) => {
     setformdata({
       ...formdata,
-      [name]: value,
+      [e.target.name]: e.target.value,
     });
   };
 
-  // Form submit function
-  const handleSubmit = (event) => {
-    event.preventDefault();
+  // submit
+  const handleSubmit = (e) => {
+    e.preventDefault();
 
-    // नवीन task object तयार केला
-    const newTask = {
-      id: Date.now(),
-      ...formdata,
-    };
+    // pass data to parent component
+    addTask(formdata);
 
-    // Context च्या मदतीने task पाठवला
-    addTask(newTask);
-
-    // Form reset केला
+    // reset the form
     setformdata({
       taskName: "",
       description: "",
@@ -48,6 +39,13 @@ const FormData = () => {
 
       <form onSubmit={handleSubmit}>
         <input
+          style={{
+            width: "auto",
+            height: 25,
+            padding: 1,
+            margin: 5,
+            borderRadius: 2,
+          }}
           type="text"
           name="taskName"
           placeholder="Enter Task name:"
@@ -59,6 +57,13 @@ const FormData = () => {
         <br />
 
         <input
+          style={{
+            width: "auto",
+            height: 25,
+            padding: 1,
+            margin: 5,
+            borderRadius: 2,
+          }}
           type="text"
           name="description"
           placeholder="Enter your description:"
@@ -70,6 +75,13 @@ const FormData = () => {
         <br />
 
         <select
+          style={{
+            width: "auto",
+            height: 25,
+            padding: 1,
+            margin: 5,
+            borderRadius: 2,
+          }}
           name="priority"
           value={formdata.priority}
           onChange={handleChange}
@@ -82,7 +94,12 @@ const FormData = () => {
         <br />
         <br />
 
-        <button type="submit">Submit</button>
+        <button
+          style={{ height: 25, width: 100, borderRadius: 5 }}
+          type="submit"
+        >
+          Submit
+        </button>
       </form>
     </div>
   );

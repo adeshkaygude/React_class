@@ -4,19 +4,16 @@ import LeftChild from "./LeftChild";
 import RightChild from "./RightChild";
 
 const PriorityMain = () => {
-  // Task साठी state तयार केला
   const [task, settask] = useState([]);
 
-  // नवीन task add करण्यासाठी function
   const addTask = (newTask) => {
     settask((prev) => [...prev, newTask]);
   };
 
   return (
-    <div>
+    <div style={{ backgroundColor: "#cedb13" }}>
       <h3 style={{ textAlign: "center" }}>Parent Component</h3>
 
-      {/* State आणि function Context द्वारे share केले */}
       <PriorityContext.Provider value={{ task, addTask }}>
         <section
           style={{
