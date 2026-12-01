@@ -1,5 +1,6 @@
 // import ClassComps from "./components/class-component/ClassComps";
-import LIfeCycle from "./components/class-component/LIfeCycle";
+// import LIfeCycle from "./components/class-component/LIfeCycsle";
+import PriorityMain from "./components/PriorityTask/PriorityMain";
 // import HOCDemo from "./components/HigherOrderComponent/HOCDemo";
 // import PlayersampleMain from "./components/Sample______/PlayersampleMain";
 
@@ -27,7 +28,9 @@ const App = () => {
       {/* <CustomHooks /> */}
       {/* <HOCDemo /> */}
       {/* <ClassComps /> */}
-      <LIfeCycle />
+      {/* <LIfeCycle /> */}
+
+      <PriorityMain />
     </div>
   );
 };

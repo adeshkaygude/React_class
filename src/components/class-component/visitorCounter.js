@@ -35,4 +35,4 @@ class VisitorCounter extends Component {
 
 export default VisitorCounter;
 //task
-//priority ,description,form ,low asel green ,middle ,no priority
+//priority ,description,form ,low asel green ,middle asel tar red  ,no priority asel tar while 
