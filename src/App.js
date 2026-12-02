@@ -1,6 +1,8 @@
 // import ClassComps from "./components/class-component/ClassComps";
 // import LIfeCycle from "./components/class-component/LIfeCycsle";
+// import PriorityMain from "./components/PriorityTask/PriorityMain";
 import PriorityMain from "./components/PriorityTask/PriorityMain";
+// import PureComponent from "./components/PureComponent/PureComponent";
 // import HOCDemo from "./components/HigherOrderComponent/HOCDemo";
 // import PlayersampleMain from "./components/Sample______/PlayersampleMain";
 
@@ -30,6 +32,8 @@ const App = () => {
       {/* <ClassComps /> */}
       {/* <LIfeCycle /> */}
 
+      {/* <PriorityMain /> */}
+      {/* <PureComponent /> */}
       <PriorityMain />
     </div>
   );
