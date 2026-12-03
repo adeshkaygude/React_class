@@ -1,11 +1,9 @@
-import PriorityMain from "./components/PriorityTask/PriorityMain";
-// import UseCallbackDemo from "./components/useEffectDemo/UseCallbackDemo";
+import UseMemoDemo from "./components/useEffectDemo/UseMemoDemo";
 
 const App = () => {
   return (
     <div>
-      {/* <UseCallbackDemo /> */}
-      <PriorityMain />
+      <UseMemoDemo />
     </div>
   );
 };
