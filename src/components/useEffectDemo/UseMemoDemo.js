@@ -1,40 +1,46 @@
 import React, { useMemo, useState } from "react";
 
 const UseMemoDemo = () => {
-  const [num, setNum] = useState(0);
-  const [inputValue, setInputValue] = useState("");
+  // Store the submitted number
+  const [number, setNumber] = useState(0);
 
-  // useMemo caches the calculated result
+  // Store the input field value
+  const [input, setInput] = useState("");
+
+  // Calculate the square using useMemo
   const result = useMemo(() => {
     console.log("useMemo executed");
 
-    // Calculate the square of the number
-    return num * num;
-  }, [num]); // Recalculate when num changes
+    return number * number;
+  }, [number]); // Recalculate only when number changes
 
-  // Get the input value from the input field
-  const valueInput = (event) => {
-    setInputValue(event.target.value);
+  // Handle input field changes
+  const handlInput = (event) => {
+    setInput(event.target.value);
   };
 
-  // Update num when the submit button is clicked
-  const handleClick = () => {
-    setNum(Number(inputValue));
+  // Submit the input value
+  const handleSubmit = () => {
+    if (input.trim() !== "") {
+      setNumber(Number(input));
+    }
   };
 
   return (
     <div>
-      <h3>The calculation is: {result}</h3>
+      <h3>Calculation value is: {result}</h3>
 
+      {/* Get a number from the user */}
       <input
         type="number"
         required
-        placeholder="Enter your number"
-        value={inputValue}
-        onChange={valueInput}
+        placeholder="Enter a number"
+        value={input}
+        onChange={handlInput}
       />
 
-      <button onClick={handleClick}>Submit</button>
+      {/* Calculate the result on button click */}
+      <button onClick={handleSubmit}>Submit</button>
     </div>
   );
 };
